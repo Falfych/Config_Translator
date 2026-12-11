@@ -1,0 +1,19 @@
+var max_hp 1.5e3
+var hero_class @"Paladin"
+
+[
+    character => #{hero_class},
+    health => #{max_hp},
+    crit_chance => 2.5e-1,
+    skills => list( @"Shield_Bash", @"Holy_Light", @"Aura" ),
+    inventory => list(
+        [
+            item_name => @"Excalibur",
+            damage => 4.2e2
+        ],
+        [
+            item_name => @"Aegis",
+            damage => 1.0e1
+        ]
+    )
+]

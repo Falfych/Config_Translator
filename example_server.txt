@@ -1,0 +1,13 @@
+var base_port 8.0e3
+var env @"production"
+
+[
+    service_name => @"auth_gateway",
+    environment => #{env},
+    ports => list( #{base_port}, 8.443e3, 9.0e3 ),
+    database => [
+        host => @"db.internal.local",
+        pool_size => 2.5e1,
+        timeout_sec => -1.5e-1
+    ]
+]
